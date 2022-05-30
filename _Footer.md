@@ -1,1 +1,1 @@
-# footer example
+# Author: Marina De Pazzi
